@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Jireh Espinal</title>
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,800;1,600&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado sticky-top">
+        <nav aria-label="Navegación principal" class="container d-flex flex-wrap justify-content-between align-items-center py-3">
+            <a class="logo" href="index.html" aria-label="Jireh Espinal, inicio">JE<span>.</span></a>
+
+            <ul class="nav">
+                <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="nosotros.html">Sobre mí</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="catalogo.html">Proyectos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contacto.html">Contacto</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="inicio">
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <p class="etiqueta">PORTFOLIO — 2026</p>
+                    <h1>Diseño que<br><em>comunica.</em></h1>
+                    <h2>Jireh Espinal · Graphic &amp; Motion Designer</h2>
+                    <p class="hero-texto">Ideas que cobran movimiento. Diseño con intención, creatividad en constante evolución.</p>
+                    <a href="catalogo.html" class="boton-je">Explorar proyectos →</a>
+                </div>
+                <div class="col-lg-5 retrato-hero">
+                    <span class="mancha" aria-hidden="true"></span>
+                    <span class="flor-hero" aria-hidden="true">✳</span>
+                    <img src="img/perfil/jireh-espinal.webp" class="foto-hero img-fluid" alt="Retrato en blanco y negro de Jireh Espinal">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="cinta" aria-label="Especialidades creativas">
+        <input type="checkbox" id="pausar-cinta" class="pausar-cinta">
+        <label for="pausar-cinta">Pausar movimiento</label>
+        <div class="cinta-ventana" aria-hidden="true"><div class="cinta-texto"><span>DISEÑO ✳ MOTION ✳ BRANDING ✳ CREATIVIDAD ✳ </span><span>DISEÑO ✳ MOTION ✳ BRANDING ✳ CREATIVIDAD ✳ </span></div></div>
+    </section>
+    <section class="servicios container py-5">
+        <p class="etiqueta">01 — ESPECIALIDADES</p>
+        <h2>Lo que hago.</h2>
+        <div class="row g-4 mt-3">
+            <article class="col-12 col-md-4">
+                <div class="tarjeta-servicio">
+                    <span>01 /</span>
+                    <h3>Diseño gráfico</h3>
+                    <p>Comunicación visual, campañas publicitarias y diseño digital.</p>
+                </div>
+            </article>
+            <article class="col-12 col-md-4">
+                <div class="tarjeta-servicio">
+                    <span>02 /</span>
+                    <h3>Motion Design</h3>
+                    <p>Animación digital, identidad en movimiento y contenido audiovisual.</p>
+                </div>
+            </article>
+            <article class="col-12 col-md-4">
+                <div class="tarjeta-servicio">
+                    <span>03 /</span>
+                    <h3>Identidad visual</h3>
+                    <p>Creación de marcas con personalidad, coherencia y propósito.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section class="manifiesto" aria-label="Mi forma de trabajar">
+        <div class="container"><p class="frase-scroll"><span class="linea">Toda marca empieza como un boceto.</span> <span class="linea">Cambia de forma, se prueba, se ajusta</span> <span class="linea acento">y termina teniendo voz propia.</span></p></div>
+    </section>
+    <section class="destacados py-5" aria-labelledby="titulo-destacados">
+        <div class="container">
+            <div class="cabecera-destacados">
+                <div>
+                    <p class="etiqueta">02 — SELECTED WORKS</p>
+                    <h2 id="titulo-destacados">Proyectos <em>seleccionados.</em></h2>
+                    <p class="intro-destacados">Una selección de mi trabajo editorial, identidad visual y diseño en movimiento.</p>
+                </div>
+                <a href="catalogo.html" class="boton-je">Ver portafolio completo ↗</a>
+            </div>
+            <div class="row g-4 mt-2">
+                <article class="col-12 col-md-6 col-lg-4">
+                    <a class="destacado-link" href="catalogo.html#signia">
+                        <div class="marco-destacado"><img src="img/signia/portada.webp" alt="Portada ilustrada de SIGNIA" loading="lazy"></div>
+                        <div class="ficha-destacado"><p class="etiqueta">01 / DISEÑO EDITORIAL</p><h3>SIGNIA <span aria-hidden="true">↗</span></h3><p>2026 · Proyecto académico</p></div>
+                    </a>
+                </article>
+                <article class="col-12 col-md-6 col-lg-4">
+                    <a class="destacado-link" href="catalogo.html#emel">
+                        <div class="marco-destacado"><img src="img/emel-lopez/pagina-04.webp" alt="Aplicaciones de identidad visual del Dr. Emel López" loading="lazy"></div>
+                        <div class="ficha-destacado"><p class="etiqueta">02 / IDENTIDAD VISUAL</p><h3>Dr. Emel López <span aria-hidden="true">↗</span></h3><p>2026 · Proyecto personal</p></div>
+                    </a>
+                </article>
+                <article class="col-12 col-md-6 col-lg-4">
+                    <a class="destacado-link" href="catalogo.html#heva">
+                        <div class="marco-destacado"><img src="img/heva/portada.webp" alt="Fotograma de la animación de HEVA" loading="lazy"><span class="marca-motion" aria-hidden="true">▶</span></div>
+                        <div class="ficha-destacado"><p class="etiqueta">03 / MOTION DESIGN</p><h3>HEVA <span aria-hidden="true">↗</span></h3><p>2025 · Duv Agency</p></div>
+                    </a>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+    <footer class="pie-pagina py-4">
+        <div class="container text-center">
+            <a class="footer-cta" href="contacto.html">Hablemos<span>.</span> ↗</a>
+            <p>© 2026 Jireh Espinal.</p>
+            <p>Graphic Designer &amp; Motion Designer</p>
+        </div>
+    </footer>
+
+</body>
+</html>
